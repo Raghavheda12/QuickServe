@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">QuickServe</string>
+    <string name="welcome_message">Your Home Services Partner</string>
+    <string name="get_started">Get Started</string>
+    <string name="our_services">Our Services</string>
+    <string name="book_now">Book Now</string>
+    <string name="place_order">Place Order</string>
+    <string name="service_details">Service Details</string>
+    <string name="confirm_booking">Confirm Booking</string>
+</resources>
